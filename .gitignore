@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual env
+.venv/
+
+# Output
+out/
+inventory_out/
+
+# macOS
+.DS_Store
+
+# VS Code (optional)
+.vscode/
